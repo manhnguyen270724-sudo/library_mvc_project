@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+.DS_Store
+*.log
+.env
+.env.local
+.htaccess.local
+public/.htaccess.local
+config/database.local.php
+/nbproject
+.vscode/
+.idea/
